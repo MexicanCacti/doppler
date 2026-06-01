@@ -39,7 +39,6 @@ void addWave(wave* waveArray)
 
 void drawWaves(wave* waveArray)
 {
-
     for(int i = 0 ; i < currentWaves; ++i)
     {
         wave w = waveArray[i];
